@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+backups/
+YDownloadOnDevice/
+state.json
+response.json
+tools.json
+*.log
+jobs/
+tools/
+photos-saved
+active.lock
+signed.*.shortcut
+test_results.json
